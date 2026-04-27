@@ -67,7 +67,7 @@ Added to the `<form>` element to disable the browser's built-in HTML5 validation
 ```bash
 # Clone the repository
 git clone https://github.com/mertkaya20/react-hook-form-practice.git
-cd react-practice
+cd react-hook-form-practice
 
 # Install dependencies
 npm install
@@ -178,7 +178,7 @@ Tarayıcının yerleşik HTML5 validasyonunu devre dışı bırakmak için `<for
 ```bash
 # Repoyu klonla
 git clone https://github.com/mertkaya20/react-hook-form-practice.git
-cd react-practice
+cd react-hook-form-practice
 
 # Bağımlılıkları yükle
 npm install
